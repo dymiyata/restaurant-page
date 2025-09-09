@@ -16,5 +16,4 @@ export default function loadHome() {
     contentElement.appendChild(headerElement);
     contentElement.appendChild(descriptionElement);
     contentElement.appendChild(imageElement);
-    return;
 };
